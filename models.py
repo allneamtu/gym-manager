@@ -1,8 +1,8 @@
 from sqlalchemy import Column, Integer, String, Boolean, DateTime, func
 from database import Base
 
-class Member(Base):
-    __tablename__ = "members"
+class User(Base):
+    __tablename__ = "users"
 
     id = Column(Integer, primary_key=True)
     first_name = Column(String(100), nullable=False)

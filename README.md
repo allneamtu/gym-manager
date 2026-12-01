@@ -1,2 +1,2 @@
 # gym-manager
-Gym management system: REST API with FastAPI, PostgreSQL and Docker for members, classes, bookings and capacity.
+Workout tracker: REST API with FastAPI, PostgreSQL and Docker to log workouts and track progress, plus group sessions with limited capacity, bookings and a waitlist.
