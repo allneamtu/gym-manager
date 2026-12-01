@@ -10,5 +10,5 @@ Closes #
 ## Checklist
 - [ ] Branch and commits follow the conventions in CONTRIBUTING.md
 - [ ] Tested locally
-- [ ] No debug prints or leftover comments
+- [ ] No debug prints or obsolete comments
 - [ ] Documentation updated (if needed)
